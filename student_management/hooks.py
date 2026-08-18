@@ -7,14 +7,244 @@ app_license = "mit"
 
 
 export_python_type_annotations = True
-fixtures = [
-    {
-        "doctype": "Property Setter",
-        "filters": [
-            ["doc_type", "=", "Tag"]
-        ]
-    }
-]
+
+# Assignment
+scheduler_events = {
+    "daily": [
+        "student_management.tasks.daily_maintenance"
+    ]
+}
+
+
+
+
+
+# fixtures = [
+#     {
+#         "doctype": "Property Setter",
+#         "filters": [
+#             ["doc_type", "=", "Tag"]
+#         ]
+#     }
+# ]
+
+# doc_events = {
+#     "Student": {
+#         "before_insert": "student_management.student_management.events.student_events.generate_roll_number"
+#     }
+# }
+
+#  app_include_css = "/assets/student_management/css/custom.css"
+
+# app_include_js = "/assets/student_management/js/custom.js"
+
+
+# page_js = {
+#     "rq-job": "public/js/background_jobs.js"
+# }
+
+
+# update_website_context = (
+#     "student_management.website.context.update_context"
+# )
+
+
+# website_route_rules = [
+#     {
+#         "from_route": "/student/<student_name>",
+#         "to_route": "student"
+#     }
+# ]
+
+# extend_website_page_controller_context = {
+#     "student": 
+#     "student_management.website.student.extend_context"
+# }
+
+
+# website_path_resolver = (
+#     "student_management.website.router.resolve_path"
+# )
+
+
+# website_clear_cache = (
+#     "student_management.website.cache.clear_cache"
+# )
+
+
+# website_catch_all = (
+#     "student_management.www.custom_404"
+# )
+
+
+# # on_login = "student_management.auth.login.on_login"
+
+
+# # on_login_failed = "student_management.auth.login.on_login_failed"
+
+# # auth_hooks = [
+# #     "student_management.auth.login.validate"
+# # ]
+
+
+
+# webform_include_js = {
+#     "Student": "public/js/registration.js"
+# }
+
+# permission_query_conditions = {
+#     "Student":
+#         "student_management.student_management.permissions.studentpermission.get_permission_query_conditions"
+# }
+
+# has_permission = {
+#     "Student":
+#         "student_management.student_management.permissions.studentpermission.has_permission"
+# }
+
+
+
+# scheduler_events = {
+#     "cron": {
+#         "* * * * *": [
+#             "student_management.student_management.scheduler.tasks.update_student_status"
+#         ]
+#     }
+# }   
+
+# user_data_fields = [
+#     {
+#         "doctype": "Student",
+#         "filter_by": "student_email",
+#         "redact_fields": [
+#             "student_name",
+#             "student_age",
+#             "mail_id_password"
+#         ],
+#         "partial": 1
+#     }
+# ]
+
+
+
+# after_install = (
+#     "student_management.student_management.install.after_install.after_install"
+# )
+
+# after_migrate = (
+#     "student_management.student_management.migrate.after_migrate.after_migrate"
+# )
+
+# after_sync = (
+#     "student_management.student_management.sync.after_sync.after_sync"
+# )
+
+
+# app_logo_url = "/assets/student_management/images/logo.png"
+
+# base_template = "student_management/templates/base.html"
+
+# base_template_map = {
+#     "student": "student_management/templates/student_base.html",
+#     "faculty": "student_management/templates/faculty_base.html"
+# }
+
+# app_title = "Student Management System"
+
+
+# doc_events = {
+#     "Library Membership": {
+#         "on_cancel": "student_management.student_management.library.library_membership.on_cancel"
+#     }
+# }
+
+
+# before_install = (
+#     "student_management.student_management.install.before_install.before_install"
+# )
+
+
+# ignore_links_on_delete = [
+#     "Student"
+# ]
+
+
+
+# has_permission = {
+#     "Student": "student_management.permissions.student_has_permission"
+# }
+
+# override_whitelisted_methods = {
+#     "frappe.client.get": "student_management.api.custom_get"
+# }
+
+# doctype_js = {
+#     "ToDo": "public/js/todo.js"
+# }
+
+# override_doctype_class = {
+#     "ToDo": "student_management.overrides.todo.CustomToDo"
+# }
+
+# app_include_js = [
+#     "/assets/student_management/js/custom_timeline.js"
+# ]
+# additional_timeline_content = {
+#     "Student": [
+#         "student_management.timeline.studenttimeline.get_timeline_data"
+#     ]
+# }
+
+# doc_events = {
+#     "Tag": {
+#         "validate": "student_management.events.validate_tag"
+#     }
+# }
+
+# override_doctype_class = {
+#     "Student": "student_management.overrides.student.CustomStudent"
+# }
+
+
+# extend_doctype_class = {
+#     "Student": [
+#         "student_management.extensions.student.StudentExtension"
+#     ]
+# }
+
+# default_mail_footer = """
+# <div>
+#     Sent via <b>Student Management System</b>
+# </div>
+# """
+
+# clear_cache = "student_management.cache.clear_cache"
+
+# portal_menu_items = [
+#     {
+#         "title": "Student Profile",
+#         "route": "/student-profile",
+#         "role": "student"
+#     }
+# ]
+
+# homepage = "student-home"
+
+# role_home_page = {
+#     "student": "student-dashboard",
+#     "teacher": "teacher-dashboard",
+# }
+
+# website_redirects = [
+#     {
+#         "source": "/old_page",
+#         "target": "/new_page"
+#     }
+# ]
+
+# get_web_pages_with_dynamic_routes = (
+#     "student_management.script.get_web_pages_with_dynamic_routes"
+# )
 # Apps
 # ------------------
 
