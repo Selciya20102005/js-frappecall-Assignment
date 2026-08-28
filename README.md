@@ -1,3 +1,26 @@
+1. Python Backend
+
+File path:
+
+student_management/task_api.py
+
+2. JavaScript Frontend
+
+File path:
+
+student_management/student_management/doctype/teacher/teacher.js
+
+This file contains the JavaScript code that adds a Create Task button to the Teacher form.
+
+
+Drive Link
+https://drive.google.com/file/d/1Jmd2iPWtYkeuGGOH3URxWJXXiVNaSyf-/view?usp=sharing
+
+https://drive.google.com/file/d/1oHDae2RRn_dwfAL0KkWOAv6BNa4J-Ph3/view?usp=sharing
+
+
+
+
 ### stuent management
 
 student managemnet system
